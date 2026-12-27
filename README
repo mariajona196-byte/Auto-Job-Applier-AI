@@ -1,0 +1,25 @@
+# AI Job Application Assistant
+
+A Streamlit web application that helps job seekers analyze their resume, match it with a job description, and generate a cover letter.
+
+## Features
+
+1. Resume Upload - Upload resume in PDF format
+2. Job Details - Enter job title, company and job description
+3. AI Job Matching - Calculates job match percentage
+4. Matching Keywords - Shows matched skills like Python, Excel, Data Analytics
+5. Skills to Review - Shows missing skills like SQL
+6. Cover Letter Generator - Creates and downloads a cover letter
+7. Application Tracker - Save and track job applications
+8. Analytics Dashboard - View total applications and average match score
+
+## Technologies Used
+
+- Python
+- Streamlit
+- PyPDF2
+- Pandas
+
+## How to Run
+
+streamlit run app.py
